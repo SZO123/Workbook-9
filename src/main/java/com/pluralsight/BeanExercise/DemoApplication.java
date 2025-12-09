@@ -13,6 +13,7 @@ public class DemoApplication {
         for (String beanName : ac.getBeanDefinitionNames()) {
             System.out.println("Bean: " + beanName);
         }
+
         MagicBean magic = ac.getBean(MagicBean.class);
         magic.printSpell();
     }
